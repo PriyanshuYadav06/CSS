@@ -1,0 +1,44 @@
+/* div{
+    background-color: royalblue;
+    position: relative;
+    top:20px;
+    left:50px;
+    bottom: 5px;
+    right:45px;
+} */
+ /* ul{
+    list-style: none;
+ }
+.css-element{
+    background-color: aquamarine;
+    position: absolute;
+    right:10px;
+    
+} */
+.parent{
+    width:50vw;
+    height:50vh;
+    background-color: antiquewhite;
+    margin: 0 auto;
+    margin-top:200px;
+    /* position: relative; */
+    overflow: scroll;
+}
+
+nav{
+    background-color: aqua;
+    position:sticky;
+    top:0;
+   
+}
+
+.child{
+    background-color: aquamarine;
+    width: 100px;
+    height: 100px;
+    border:2px solid black;
+    /* position:absolute; */
+    /* position: fixed; */
+    /* position: sticky; */
+    /* top:15px; */
+}

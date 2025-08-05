@@ -1,0 +1,12 @@
+1)difference between opacity and alpha chanel;
+
+if i have a div and some text present
+in it and if i use opacity:0.5;  then 
+it make my whole div 50% transparent
+including background colour and text which is not good if i want 
+only background colour to be 50% transparent. that's why we  use alpha
+channel to set the opacity of background colour  
+only not the text.
+2)translate main ye aspas ka content ko push nahi karta hain bas jaga change kar leta hain;
+translateX(100%)=>moves by its own width
+translateY(100%)=>moves by its own height

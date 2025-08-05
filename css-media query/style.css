@@ -1,0 +1,23 @@
+.box{
+    border:5px solid royalblue;
+    background-color: rgba(0, 0, 0, 0);
+    height: 100px;
+    width: 100px;
+    print-color-adjust:exact;
+    font-size: 2rem;
+    overflow:hidden;
+}
+@media (orientation:portrait) and (width>500px) {
+    .box{
+        border:5px solid rgba(65, 105, 225, 0.187);
+        background-color: rgb(171, 62, 62);
+        transform: scale(1.5);
+    }
+}
+@media (300px < width < 500px) {
+    .box{
+        border:5px solid rgba(65, 105, 225, 0);
+        background-color: rgba(171, 62, 62, 0.147);
+        transform: scale(1.5);
+    }
+}

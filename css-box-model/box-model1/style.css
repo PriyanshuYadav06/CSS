@@ -1,0 +1,29 @@
+*{
+
+}
+/* ✅ This makes width and height include padding and border (recommended for layout consistency). */
+.box1{
+    color: yellow;
+    padding: 20px;
+    margin:50px;
+    border: 2px solid blue;
+    height: 100px;
+    width: 200px;
+    box-sizing: border-box;
+}
+/* By default, padding and border add to the size of the box. */
+.box2{
+    color:red;
+    padding: 20px;
+    margin: 10px;
+    border: 2px solid black;
+    height: 100px;
+    width: 200px;
+    box-sizing: content-box;
+}
+.box{
+    background-color: aqua;
+}
+/* <Margin collapse */
+/* When two vertical margins meet, they don't add up — instead, the larger margin wins.
+This is called margin collapsing. */

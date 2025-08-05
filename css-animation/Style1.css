@@ -1,0 +1,25 @@
+* {
+  /* margin: 0; */
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  height: 100vh;
+  background: #111;
+  color: white;
+}
+h1::after {
+  content: "like kardo";
+  background-color: blue;
+  font-size: 20px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
+h1::before {
+  content: "subscribe";
+  color: white;
+  background-color: crimson;
+  font-size: 20px;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
